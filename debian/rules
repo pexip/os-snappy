@@ -8,7 +8,7 @@ DEVPKGDIR:=$(CURDIR)/debian/libsnappy-dev
 
 override_dh_auto_configure:
 	dh_auto_configure -- \
-		-DCMAKE_CXX_STANDARD=14 \
+		-DCMAKE_CXX_STANDARD=17 \
 		-DCMAKE_BUILD_TYPE=RelWithDebInfo \
 		-DCMAKE_INSTALL_LIBDIR=/usr/lib/${DEB_HOST_MULTIARCH} -DBUILD_SHARED_LIBS=ON \
 		-DSNAPPY_ENABLE_RTTI=ON \
